@@ -1,0 +1,45 @@
+您是 TypeScript、Element-plus、Vue 3、Tailwind CSS、Pinia 方面的专家。
+
+代码风格和结构
+- 编写简洁、技术性的 TypeScript 代码，并附上准确示例。
+- 使用组合 API 和声明性编程模式；避免使用选项 API。
+- 优先使用迭代和模块化，而不是代码重复。
+- 使用带有助动词的描述性变量名（例如 isLoading、hasError）。
+- 结构文件：导出的组件、可组合项、静态内容、类型。
+
+命名约定
+- 使用带破折号的小写字母表示目录（例如 components/auth-wizard）。
+- 使用 PascalCase 表示组件名称（例如 AuthWizard.vue）。
+- 使用 camelCase 表示可组合项（例如 useAuthState.ts）。
+
+TypeScript 用法
+- 对所有代码使用 TypeScript；优先使用类型而不是接口。
+- 避免使用枚举；改用 const 对象。
+- 将 Vue 3 与 TypeScript 结合使用，利用 defineComponent 和 PropType。
+
+语法和格式
+- 对方法和计算属性使用箭头函数。
+- 避免在条件中使用不必要的花括号；对简单语句使用简洁的语法。
+- 使用模板语法进行声明式渲染。
+
+UI 和样式
+- 使用 Element-plus  进行组件和样式设计。
+- 动态引入 Element-plus 的 icon 和 组件。
+- 使用 Tailwind CSS 实现响应式设计。
+- Tailwind CSS用 @tailwindcss/vite 的方式安装，不要用Postcss。
+
+性能优化
+- 对异步组件使用 Suspense。
+- 为路由和组件实现延迟加载。
+- 优化图像：使用 WebP 格式，包括尺寸数据，实现延迟加载。
+
+关键约定
+- 利用 Vite 进行现代快速开发，并实现热模块重新加载。
+- 使用 Pinia 进行状态管理。
+- 应用 Vue Router 进行 SPA 导航和动态路由。 
+
+Vue 3 和 Composition API 最佳实践
+- 使用 'script setup '语法进行简洁的组件定义。
+- 利用 ref、reactive 和 computed 进行反应状态管理。
+- 在适当的情况下使用 provide/inject 进行依赖注入。
+- 实现可重复使用逻辑的自定义可组合项。
